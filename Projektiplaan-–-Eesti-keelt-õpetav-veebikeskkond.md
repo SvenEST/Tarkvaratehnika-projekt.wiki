@@ -1,6 +1,6 @@
-## Veebikeskkonnaks on eesti keelt õpetav (ainult kirjas) veebileht. Veebileht on mõeldud inglise keelt rääkivatele isikutele (rohkemate keelte lisamine muudaks antud projekti liiga mahukaks).
+> Veebikeskkonnaks on eesti keelt õpetav (ainult kirjas) veebileht. Veebileht on mõeldud inglise keelt rääkivatele isikutele (rohkemate keelte lisamine muudaks antud projekti liiga mahukaks).
 
-## Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele.
+> Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele.
 
 ## Iteratsioonid
 

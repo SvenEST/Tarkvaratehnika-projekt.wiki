@@ -8,11 +8,13 @@
 
 1. Projekti aluse koostamine Javas ning esialgse veebikeskkonna UI loomine
 
-* Kasutaja saab sisselogimata mängida vähemalt ühte mängu
-* Veebilehel vajalike osade loomine (nupud, nimekirjad jne)
+`* Kasutaja saab sisselogimata mängida vähemalt ühte mängu`
+`* Veebilehel vajalike osade loomine (nupud, nimekirjad jne)`
+
 2. Põhilise funktsionaalsuse realiseerimine
-* Vähemalt ühe eesti keelt õpetava mängu loomine
-* Loodud mängu testimine
+
+`* Vähemalt ühe eesti keelt õpetava mängu loomine`
+`* Loodud mängu testimine`
 
 ### 2. Iteratsioon – Sisselogimise, kasutajakontode ja andmete säilitamise loomine (tähtaeg 11. nädal)
 

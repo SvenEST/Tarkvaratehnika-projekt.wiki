@@ -1,0 +1,1 @@
+Õige projekt asub aettelv/ESTLINGO. See projekt on mõeldud igasuguste githubi jms testimiseks.
